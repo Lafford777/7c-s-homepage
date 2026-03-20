@@ -1,0 +1,27 @@
+{
+  "software": {
+    "title": "软件能力",
+    "categories": [
+      {
+        "name": "编程语言",
+        "items": ["Python", "Excel", "SQL", "MATLAB"]
+      },
+      {
+        "name": "设计工具",
+        "items": ["Photoshop", "Illustrator", "Figma"]
+      },
+      {
+        "name": "AI 产品",
+        "items": ["ChatGPT", "Claude", "Gemini", "Nano Banana Pro", "Qwen Image 2.0", "Seedance 2.0"]
+      }
+    ]
+  },
+  "languages": {
+    "title": "语言水平",
+    "items": [
+      { "name": "CET-4", "score": "610+", "desc": "英语四级" },
+      { "name": "CET-6", "score": "560+", "desc": "英语六级" },
+      { "name": "英语", "desc": "获德国工程院院士、慕尼黑大学地理系教授语言证明" }
+    ]
+  }
+}
