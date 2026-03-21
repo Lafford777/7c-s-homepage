@@ -1061,6 +1061,12 @@ body {
     left: 0;
   }
 
+  .timeline-content {
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+  }
+
   .meta {
     flex-direction: column;
     gap: 0.5rem;
