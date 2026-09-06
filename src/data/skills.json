@@ -8,11 +8,11 @@
       },
       {
         "name": "设计工具",
-        "items": ["Photoshop", "Illustrator", "Figma"]
+        "items": ["Photoshop", "Illustrator", "DaVinci Resolve", "Figma"]
       },
       {
         "name": "AI 产品",
-        "items": ["ChatGPT", "Claude", "Gemini", "Nano Banana Pro", "Qwen Image 2.0", "Seedance 2.0"]
+        "items": ["Claude Code", "CodeX", "HappyHorse", "Seedance2.0", "Nano Banana Pro"]
       }
     ]
   },

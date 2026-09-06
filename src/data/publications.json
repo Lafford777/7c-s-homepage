@@ -1,5 +1,14 @@
 [
   {
+    "title": "Qwen-Image-Bench: From Generation to Creation in Text-to-Image Evaluation",
+    "authors": "Niantong Li, Guangzheng Hu, Weixu Qiao, Ying Ba, Qichen Hong, et al.",
+    "venue": "EMNLP",
+    "year": "2026",
+    "link": "https://arxiv.org/abs/2605.28091",
+    "type": "论文",
+    "image":"/images/pub/ACL.png"
+  },
+  {
     "title": "Where to go green and who benefits? Coordinated green infrastructure planning for cross-regional flood risk management",
     "authors": "Qichen Hong, Haoxun Zhang, Bin Chen, Steffen Nijhuis, Yuting Xie",
     "venue": "International Journal of Disaster Risk Reduction",
